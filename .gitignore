@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+/.runtime
+.cache/
+# Real projects hold the user's media: local only. The skeleton and its README are tracked.
+/projects/*
+!/projects/README.md
+models/
+.env
+.env.*
+/library/
+.pytest_cache/
+*.tmp
+# Meme sound audio is other people's (rights unknown): local only, fetched by tools/setup.py meme-sfx.
+/sfx/meme/*
+!/sfx/meme/README.md
+!/sfx/meme/index.json
+/.rail/
+# What the person likes is theirs.
+/preferences.md
+/benchmarks/
+/music/tracks/
+/music/imports/
+/sfx/imports/
